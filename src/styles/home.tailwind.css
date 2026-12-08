@@ -1,0 +1,5 @@
+/* Tailwind CSS for this page (settings in tailwind.config.js at the project root).
+   Imported after the page's own CSS in main.jsx, so Tailwind classes come last, like the design's rules did. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
